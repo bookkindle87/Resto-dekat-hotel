@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "panduan-kuliner-bali",
+  "name": "resto-dekat-hotel",
   "compatibility_date": "2026-12-24",
   "assets": {
     "directory": "."
